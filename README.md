@@ -1,8 +1,8 @@
-# Performance 404 — versiones
+# Chrono — versiones
 
-Solo binarios firmados de **Performance 404 (by Herror)**. Sin código fuente. La app descarga de aquí, comprueba la firma ECDSA de `latest.json` y siempre pide confirmación antes de instalar.
+Solo binarios firmados de **Chrono (by Herror)**, antes llamado Performance 404. Sin código fuente. La app descarga de aquí, comprueba la firma ECDSA de `latest.json` y siempre pide confirmación antes de instalar.
 
-Última versión: **1.7.3**.
+Última versión: [ver la release más reciente](https://github.com/Herror7/Performance404-releases/releases/latest).
 
 ## Qué es
 
@@ -15,4 +15,9 @@ Aplicación para Windows 11 x64 que ajusta el rendimiento del PC al jugar y lo m
 
 Los anticheats (Vanguard, BattlEye, EAC, Sentinel…) y sus componentes nunca se modifican. No se prometen ganancias de FPS ni compatibilidad certificada con ningún anticheat.
 
-Instala `Performance404-Setup-x.y.z.exe` (o descarga el paquete ZIP) desde la última release. Cierra el panel y usa «Salir y solicitar restauración» en la bandeja antes de actualizar a mano.
+## Instalar
+
+Descarga `Performance404-Setup-x.y.z.exe` (o el paquete ZIP) de la última release. El nombre del archivo conserva «Performance404» por compatibilidad; la aplicación instalada se llama Chrono y se ejecuta como `Chrono.exe`.
+
+- Si actualizas a mano, cierra el panel y usa «Salir y solicitar restauración» en la bandeja antes.
+- Desde 1.9.14 la app se ejecuta como `Chrono.exe`. Las versiones 1.9.13 o anteriores rechazan ese paquete desde su botón «Descargar e instalar»: actualiza esa vez con el instalador descargado de aquí.
