@@ -1,6 +1,6 @@
 # Chrono — versiones
 
-Solo binarios firmados de **Chrono (by Herror)**, antes llamado Performance 404. Sin código fuente. La app descarga de aquí, comprueba la firma ECDSA de `latest.json` y siempre pide confirmación antes de instalar.
+Solo binarios firmados de **Chrono (by Herror)**. Sin código fuente. La app descarga de aquí, comprueba la firma ECDSA de `latest.json` y siempre pide confirmación antes de instalar.
 
 Última versión: [ver la release más reciente](https://github.com/Herror7/Performance404-releases/releases/latest).
 
