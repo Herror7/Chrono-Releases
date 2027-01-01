@@ -4,6 +4,8 @@
 
 Última versión: **5.2.0**.
 
+Última versión: **5.2.0**.
+
 Este repositorio no contiene código fuente ni descargas: el programa y sus instaladores están en un repositorio privado.
 
 ## Qué respeta siempre
